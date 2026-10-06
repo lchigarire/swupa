@@ -1,0 +1,28 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# Flutter / Dart
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/pubspec.lock
+app/**/Pods/
+app/android/.gradle/
+app/android/local.properties
+app/ios/Flutter/Generated.xcconfig
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
